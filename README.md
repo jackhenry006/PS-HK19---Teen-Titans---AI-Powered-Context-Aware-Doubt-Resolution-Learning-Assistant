@@ -1,0 +1,2 @@
+# PS-HK19---Teen-Titans---AI-Powered-Context-Aware-Doubt-Resolution-Learning-Assistant
+KnowNow is an AI platform providing personalized, level-appropriate doubt-solving. It cuts search time with focused explanations, tracks previous doubts to find weak spots, and aligns with learning goals like exams or revision. By boosting clarity and efficiency, it turns academic hurdles into stepping stones for student confidence.
